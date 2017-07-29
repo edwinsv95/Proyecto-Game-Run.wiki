@@ -14,3 +14,9 @@ El Corona SDK es desarrollado y mantenido por Corona Labs y es una plataforma co
 > Ahora que tenemos el simulador Corona funcionando, necesitamos tener un editor de texto para escribir y editar Lua. Recomiendo Sublime Text 2, que es de descarga gratuita. Es un magnífico y popular editor de texto que soporta resaltado sintáctico y cargado de otras características útiles. Ésto es especialmente útil si vas a escribir aplicaciones largas y complejas. Soporta Lua junto con otros 43 lenguajes de programación. 
 
 ![](https://cdn.tutsplus.com/mobile/uploads/2014/01/introduction-to-lua-sublime-text.png)
+4. **RESUMEN**
+>Como supondréis, una de las mayores ventajas de programar con un software multiplataforma como Corona SDK es la gran cantidad de tiempo que nos ahorraremos programando, ya que de un solo proyecto vamos a poder compilar directamente para todas las mayores plataformas de dispositivos móviles existentes, esto incluye Android, iPhone, iPod y Kindle.
+
+>Con su motor Open GL integrado y su potente motor de física, Corona SDK es perfecto para programar videojuegos de género muy diverso, por su potencia y simplicidad. Esto no significa que no puedas desarrollar cualquier otro tipo de aplicación que desees con Corona SDK, ya que sus numerosas extensiones lo convierten en una herramienta de programación sumamente versátil y sencilla.
+
+>El lenguaje utilizado para programar con Corona SDK es el LUA, un potente lenguaje interpretado que te simplifica la programación y disminuye el volumen de código escrito en un ratio aproximado de 10 a 1.
