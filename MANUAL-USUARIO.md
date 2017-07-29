@@ -1,6 +1,6 @@
 1. **EJECUTAR EL JUEGO**
-> Como vemos que corona sdk cuenta con  plataformas de dispositivos móviles existentes, esto incluye Android, iPhone, 
- el mismo windows, y mac. lo primero que hacemos es poder ejecutar el juego.
+> Como vemos que corona sdk cuenta con  plataformas de dispositivos móviles existentes, esto incluye Android con su .apk, iPhone, 
+ el mismo windows con el .exe, y mac. lo primero que hacemos es poder ejecutar el juego.
 2. **JUGAR**
 > El juego cuenta con un boton **JUGAR** donde se nos habilitara los niveles que cuenta el juego.
 dicho juego cuenta con 10 niveles.
